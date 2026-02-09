@@ -1,3 +1,6 @@
 UPLOAD = "upload"
 DATA_TABLE = "data_table"
 FILE_STORE = "file_store"
+X_AXIS = "x_axis"
+Y_AXIS = "y_axis"
+Z_AXIS = "z_axis"
